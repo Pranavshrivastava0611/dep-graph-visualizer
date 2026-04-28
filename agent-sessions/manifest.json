@@ -1,0 +1,38 @@
+{
+  "mode": "collected",
+  "generatedAt": "2026-04-28T21:15:52.091Z",
+  "projectRoot": "/home/pain/Documents/dep-graph",
+  "outputDir": "/home/pain/Documents/dep-graph/agent-sessions",
+  "windowMinutes": 90,
+  "cutoffTime": "2026-04-28T19:45:52.083Z",
+  "providers": {
+    "codex": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "No recent Codex sessions matched this project",
+      "artifacts": []
+    },
+    "claude": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /home/pain/.claude/projects",
+      "artifacts": []
+    },
+    "opencode": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "Missing path: /home/pain/.local/share/opencode/opencode.db",
+      "artifacts": []
+    },
+    "cursor": {
+      "found": 0,
+      "copied": 0,
+      "skippedReason": "No Cursor workspaceStorage directory found",
+      "artifacts": []
+    }
+  },
+  "artifacts": [],
+  "totalArtifacts": 0,
+  "emptyUploadApproved": true,
+  "emptyUploadApprovedAt": "2026-04-28T21:19:18.824Z"
+}
